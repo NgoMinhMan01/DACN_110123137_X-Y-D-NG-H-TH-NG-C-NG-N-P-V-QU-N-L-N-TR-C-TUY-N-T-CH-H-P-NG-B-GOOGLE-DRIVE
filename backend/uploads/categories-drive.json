@@ -1,0 +1,65 @@
+{
+  "rootFolderName": "NopDoAn_DACN",
+  "rootFolderId": "1zgwc4am0xfa6lvVjOJhJYyg2ECamLB6-",
+  "hierarchy": [
+    "NienKhoa_XX-YY",
+    "CoSoNganh | ChuyenNganh | TotNghiep",
+    "Lop (DA23TTA..D)",
+    "MSSV - TenDeTai"
+  ],
+  "categories": {
+    "DoAnCoSo": {
+      "folder": "CoSoNganh",
+      "label": "Đồ án cơ sở ngành"
+    },
+    "DoAnChuyenNganh": {
+      "folder": "ChuyenNganh",
+      "label": "Đồ án chuyên ngành"
+    },
+    "KhoaLuanTotNghiep": {
+      "folder": "TotNghiep",
+      "label": "Đồ án tốt nghiệp"
+    }
+  },
+  "folderCache": {
+    "NienKhoa_26-27/CoSoNganh/DA23TTC": "1t2pzZiLMUlzTSO6dorHYpcByfVLW1gC1",
+    "NienKhoa_26-27/CoSoNganh/DA23TTA": "1NqiFtQshn45VwhfaV6_kYS3et0VwTZjC",
+    "NienKhoa_26-27/CoSoNganh/DA23TTB": "1WyL9YYpCunwBFRJZf9Ku02LLLad1f0O4",
+    "NienKhoa_26-27/CoSoNganh/DA23TTD": "1__OLFXRyDPOjCrD70pgpLx4q6xRaOwmT",
+    "NienKhoa_26-27/ChuyenNganh/DA23TTA": "1q0yy8LKFfJaLFL4fRpUfQKCiUqoGze3E",
+    "NienKhoa_26-27/ChuyenNganh/DA23TTB": "1_F4K5muxgurA_jDXHwJ0To-MZfiOSXZW",
+    "NienKhoa_26-27/ChuyenNganh/DA23TTC": "1rJZzX9BtYWxPUJIqzL1kg9n0wYdVxM8P",
+    "NienKhoa_26-27/ChuyenNganh/DA23TTD": "1drKleSCi5O2nmdLllOsV5vKMsIlGKXhb",
+    "NienKhoa_26-27/TotNghiep/DA23TTA": "1es_RNm1vE5sWvrAEBAew8EIEqxz6qTtU",
+    "NienKhoa_26-27/TotNghiep/DA23TTC": "1NkiEGrDkopgTUtl20lOgWh397hts7yqI",
+    "NienKhoa_26-27/TotNghiep/DA23TTB": "1rAeFzdeKmMYWIH0R5PUUePXtZzbc60IN",
+    "NienKhoa_26-27/TotNghiep/DA23TTD": "1SXtk1MkA-0oF4wLYCNeBqe_S1-WLKdPC"
+  },
+  "storageMode": "drive",
+  "periods": {
+    "KLTN-HK1-2627": {
+      "periodId": "KLTN-HK1-2627",
+      "name": "Tốt nghiệp · Học kỳ 1",
+      "category": "KhoaLuanTotNghiep",
+      "folderId": "1xAQwTKuqNZK6b1rIj5zlBV5_L0mYkwoc"
+    },
+    "hk2": {
+      "periodId": "hk2",
+      "name": "cơ sở ngành",
+      "category": "DoAnCoSo",
+      "folderId": "10wxcVbnHt-UJDvnlDFCNu8KaywXg9_Nc"
+    },
+    "CSN-600496": {
+      "periodId": "CSN-600496",
+      "name": "csn",
+      "category": "DoAnCoSo",
+      "folderId": "1tJAY4XBOH0aUNw6wvmLljNB7JwF5FS7G"
+    },
+    "CSN-635383": {
+      "periodId": "CSN-635383",
+      "name": "csn",
+      "category": "DoAnCoSo",
+      "folderId": "1tJAY4XBOH0aUNw6wvmLljNB7JwF5FS7G"
+    }
+  }
+}

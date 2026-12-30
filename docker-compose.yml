@@ -1,0 +1,19 @@
+services:
+  dacn-backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: dacn-backend
+    restart: unless-stopped
+    ports:
+      - "${PORT:-5000}:5000"
+    env_file:
+      - .env
+    environment:
+      - PORT=5000
+      - DB_PATH=/app/db/portal.sqlite
+      - CATEGORIES_DRIVE_FILE=/app/uploads/categories-drive.json
+      - UPLOAD_TMP_DIR=/app/uploads/tmp
+    volumes:
+      - ./backend/db:/app/db
+      - ./backend/uploads:/app/uploads
